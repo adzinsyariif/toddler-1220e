@@ -9,6 +9,12 @@ a toddler negotiating for one more story, armed with impeccable monster
 logic and a very reasonable safety proposal — to `entry.txt` in the
 output directory. The line is 100 characters, well under the 120 limit.
 
+## Why this line
+
+The toddler is not stalling — she is offering protection. Sleep now and
+the monsters relocate to Mama's room; one more story keeps everyone
+safe. A threat, a deal, and genuine toddler logic in a single breath.
+
 ## Run
 
 ```sh
